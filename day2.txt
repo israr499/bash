@@ -1,0 +1,1 @@
+ Bash script that collects and displays system info like CPU, RAM, disk, OS and uptime using variables, command substitution, pipes, grep, awk and here-doc.
